@@ -1,0 +1,890 @@
+{
+  "meta": {
+    "slug": "example-halden",
+    "version": 1,
+    "status": "example",
+    "note": "Halden is a fictional brand written for this harness. Every value is sample data."
+  },
+  "brand": {
+    "name": "Halden",
+    "descriptor": "Outdoor equipment for walking, camping and the mountains.",
+    "tagline": "Made for the long way round.",
+    "logo": {
+      "svg": null,
+      "wordmark": "HALDEN",
+      "wordmark_style": {
+        "tracking": "0.14em",
+        "weight": 800
+      }
+    },
+    "voice": {
+      "summary": "Plain, practical and calm. Says what the product does and how much it weighs before saying how it feels.",
+      "do": [
+        "Lead with a measurable fact",
+        "Use metric units",
+        "Write to one reader as you"
+      ],
+      "avoid": [
+        "Exclamation marks",
+        "Superlatives without a number",
+        "Emoji"
+      ],
+      "spelling": "British English"
+    }
+  },
+  "business": {
+    "model": "both",
+    "vertical": "outdoor equipment",
+    "audience": "Walkers and campers; outdoor schools and rental companies buying in volume",
+    "market": {
+      "country": "Poland",
+      "countries": [
+        "Poland",
+        "Germany",
+        "Czechia",
+        "Slovakia"
+      ],
+      "language": "English",
+      "languages": [
+        "English",
+        "Polski",
+        "Deutsch"
+      ],
+      "currency": {
+        "code": "PLN",
+        "symbol": "zł",
+        "position": "after"
+      },
+      "other_currencies": [
+        {
+          "code": "EUR",
+          "symbol": "€",
+          "position": "before",
+          "rate": 0.235
+        }
+      ],
+      "vat_rate": 0.23,
+      "prices_include_vat": true,
+      "template_price_scale": 4
+    }
+  },
+  "technology": {
+    "platform": "commercetools",
+    "frontend": "Headless, Next.js with the CommerceBooster UI kit",
+    "cms": "Not decided",
+    "search": "Not decided",
+    "payments": [
+      "Cards",
+      "BLIK",
+      "Przelewy24"
+    ],
+    "constraints": [
+      "Checkout is fully custom in a headless build, so the mocked checkout can be built as shown"
+    ]
+  },
+  "tokens": {
+    "color": {
+      "primary": "#1F4D3A",
+      "accent": "#C2410C",
+      "background": "#FAFAF7",
+      "muted": "#F2F1EC",
+      "muted_2": "#E3E1D9",
+      "border": "#E3E1D9",
+      "border_2": "#CFCCC1",
+      "foreground": "#14180F",
+      "foreground_2": "#555A4E",
+      "foreground_3": "#8F9385"
+    },
+    "radius": "soft",
+    "header": "dark-nav",
+    "font": {
+      "body": {
+        "family": "Inter",
+        "source": "google",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ]
+      },
+      "heading": {
+        "family": "Archivo",
+        "source": "google",
+        "weights": [
+          600,
+          700,
+          800
+        ]
+      }
+    },
+    "heading": {
+      "weight": 700,
+      "tracking": "-0.02em",
+      "case": "none"
+    }
+  },
+  "scope": {
+    "pages": [
+      "home",
+      "category",
+      "product",
+      "cart",
+      "checkout",
+      "confirmation",
+      "account",
+      "login",
+      "search",
+      "ai"
+    ],
+    "dark_mode": true,
+    "accessibility": "WCAG 2.2 AA",
+    "features": {
+      "ai_assistant": true,
+      "volume_pricing": true,
+      "store_switcher": false
+    }
+  },
+  "store": {
+    "categories": [
+      {
+        "name": "Tents",
+        "tint": "#E6ECE3",
+        "subs": [
+          "Trekking tents",
+          "Family tents",
+          "Tarps and shelters"
+        ],
+        "promo": "Shelter that pitches in the rain"
+      },
+      {
+        "name": "Sleeping",
+        "tint": "#E9E7F0",
+        "subs": [
+          "Sleeping bags",
+          "Mats",
+          "Pillows"
+        ],
+        "promo": "Warm nights down to zero"
+      },
+      {
+        "name": "Backpacks",
+        "tint": "#EFE9DF",
+        "subs": [
+          "Trekking packs",
+          "Daypacks",
+          "Dry bags"
+        ],
+        "promo": "Carry twenty kilos on your hips"
+      },
+      {
+        "name": "Clothing",
+        "tint": "#E3ECEE",
+        "subs": [
+          "Jackets",
+          "Base layers",
+          "Socks"
+        ],
+        "promo": "Layers for changing weather"
+      },
+      {
+        "name": "Camp kitchen",
+        "tint": "#F4E9E1",
+        "subs": [
+          "Stoves",
+          "Cookware",
+          "Bottles and flasks"
+        ],
+        "promo": "Hot food in three minutes"
+      }
+    ],
+    "products": [
+      {
+        "id": "tent2",
+        "title": "Fjell 2 Trekking Tent, 2 Person",
+        "brand": "Halden",
+        "category": "Tents",
+        "sub": "Trekking tents",
+        "price": 1299,
+        "rating": 4.7,
+        "reviews": 412,
+        "stock": 38,
+        "sku": "HA-TT-0200",
+        "description": "A two-person, three-season tent that pitches in one piece, so the inner stays dry in rain. Two doors and two porches keep boots and packs out of the sleeping area.",
+        "bullets": [
+          "Weighs 2.1 kg packed",
+          "Pitches outer and inner together",
+          "Two doors, two porches",
+          "Packs to 42 × 14 cm"
+        ],
+        "specs": {
+          "Sleeps": "2",
+          "Seasons": "3",
+          "Weight": "2.1 kg",
+          "Hydrostatic head": "3,000 mm fly, 5,000 mm floor",
+          "Poles": "Aluminium 7001",
+          "Warranty": "5 years"
+        },
+        "variants": [
+          "Moss green",
+          "Slate grey"
+        ],
+        "old_price": 1499,
+        "badge": "Sale"
+      },
+      {
+        "id": "tent4",
+        "title": "Dalen 4 Family Tent",
+        "brand": "Halden",
+        "category": "Tents",
+        "sub": "Family tents",
+        "price": 2190,
+        "rating": 4.6,
+        "reviews": 188,
+        "stock": 14,
+        "sku": "HA-FT-0400",
+        "description": "A tunnel tent with standing height in the living area and a darkened bedroom for four. One person can pitch it in about fifteen minutes.",
+        "bullets": [
+          "Standing height 195 cm",
+          "Darkened bedroom for four",
+          "Sewn-in groundsheet",
+          "Colour-coded poles"
+        ],
+        "specs": {
+          "Sleeps": "4",
+          "Seasons": "3",
+          "Weight": "12.4 kg",
+          "Hydrostatic head": "4,000 mm",
+          "Living area": "5.2 m²",
+          "Warranty": "5 years"
+        },
+        "variants": [
+          "4 person",
+          "6 person"
+        ]
+      },
+      {
+        "id": "tarp",
+        "title": "Skur Tarp 3 × 3 m",
+        "brand": "Halden",
+        "category": "Tents",
+        "sub": "Tarps and shelters",
+        "price": 329,
+        "rating": 4.8,
+        "reviews": 640,
+        "stock": 120,
+        "sku": "HA-TP-0303",
+        "description": "A square tarp with sixteen attachment points, for a lunch shelter, a porch over the tent door or a minimalist camp.",
+        "bullets": [
+          "16 reinforced attachment points",
+          "Weighs 540 g",
+          "Seam-taped ridge line",
+          "Guy lines and stuff sack included"
+        ],
+        "specs": {
+          "Size": "3 × 3 m",
+          "Weight": "540 g",
+          "Fabric": "Ripstop nylon, silicone coated",
+          "Hydrostatic head": "3,000 mm",
+          "Attachment points": "16",
+          "Warranty": "3 years"
+        },
+        "variants": [
+          "3 × 3 m",
+          "4 × 3 m"
+        ],
+        "badge": "New"
+      },
+      {
+        "id": "bag0",
+        "title": "Varde 0 Down Sleeping Bag",
+        "brand": "Halden",
+        "category": "Sleeping",
+        "sub": "Sleeping bags",
+        "price": 1090,
+        "rating": 4.8,
+        "reviews": 356,
+        "stock": 52,
+        "sku": "HA-SB-0000",
+        "description": "A down mummy bag rated to 0 °C comfort for spring to autumn in the mountains. The down is certified to the Responsible Down Standard.",
+        "bullets": [
+          "Comfort 0 °C, limit −6 °C",
+          "650 g of 750 fill-power down",
+          "Two-way zip with a draught tube",
+          "Compression sack included"
+        ],
+        "specs": {
+          "Comfort": "0 °C",
+          "Limit": "−6 °C",
+          "Weight": "1,050 g",
+          "Fill": "Down, 750 cuin, RDS certified",
+          "Fits": "Up to 185 cm",
+          "Warranty": "5 years"
+        },
+        "variants": [
+          "Regular",
+          "Long"
+        ],
+        "badge": "Bestseller"
+      },
+      {
+        "id": "mat",
+        "title": "Lett Self-Inflating Mat, 5 cm",
+        "brand": "Halden",
+        "category": "Sleeping",
+        "sub": "Mats",
+        "price": 349,
+        "rating": 4.5,
+        "reviews": 921,
+        "stock": 210,
+        "sku": "HA-SM-0050",
+        "description": "A 5 cm self-inflating mat that insulates well enough for frosty nights. Open the valve and it fills itself in a few minutes.",
+        "bullets": [
+          "R-value 4.2 for three-season use",
+          "Self-inflating, flat valve",
+          "Non-slip surface",
+          "Repair kit included"
+        ],
+        "specs": {
+          "Thickness": "5 cm",
+          "R-value": "4.2",
+          "Size": "183 × 51 cm",
+          "Weight": "890 g",
+          "Packed": "28 × 16 cm",
+          "Warranty": "3 years"
+        },
+        "variants": [
+          "Regular",
+          "Wide"
+        ],
+        "old_price": 399,
+        "badge": "Sale"
+      },
+      {
+        "id": "pillow",
+        "title": "Sky Inflatable Pillow",
+        "brand": "Halden",
+        "category": "Sleeping",
+        "sub": "Pillows",
+        "price": 89,
+        "rating": 4.4,
+        "reviews": 1508,
+        "stock": 430,
+        "sku": "HA-PL-0001",
+        "description": "An inflatable pillow with a soft brushed top that packs down to the size of an egg.",
+        "bullets": [
+          "Weighs 78 g",
+          "Brushed, quiet top fabric",
+          "Fine-tune firmness with the valve",
+          "Attaches to the mat with a strap"
+        ],
+        "specs": {
+          "Size": "42 × 30 × 11 cm",
+          "Weight": "78 g",
+          "Packed": "8 × 5 cm",
+          "Fabric": "Recycled polyester",
+          "Valve": "Two-way flat valve",
+          "Warranty": "2 years"
+        },
+        "variants": [
+          "Regular",
+          "Large"
+        ]
+      },
+      {
+        "id": "pack55",
+        "title": "Ryggen 55 Trekking Backpack",
+        "brand": "Halden",
+        "category": "Backpacks",
+        "sub": "Trekking packs",
+        "price": 799,
+        "rating": 4.7,
+        "reviews": 533,
+        "stock": 64,
+        "sku": "HA-BP-0055",
+        "description": "A 55-litre pack with an adjustable back for trips of several days. The hip belt carries most of the load, and the front opens like a suitcase.",
+        "bullets": [
+          "Adjustable back length, S to L",
+          "Front and top access",
+          "Rain cover in the base pocket",
+          "Hip-belt pockets for a phone and snacks"
+        ],
+        "specs": {
+          "Volume": "55 L",
+          "Weight": "1.9 kg",
+          "Back length": "Adjustable, 42–54 cm",
+          "Load": "Up to 20 kg",
+          "Fabric": "Recycled nylon 210D",
+          "Warranty": "10 years"
+        },
+        "variants": [
+          "Forest",
+          "Graphite"
+        ],
+        "badge": "Bestseller"
+      },
+      {
+        "id": "pack24",
+        "title": "Sti 24 Daypack",
+        "brand": "Halden",
+        "category": "Backpacks",
+        "sub": "Daypacks",
+        "price": 349,
+        "rating": 4.6,
+        "reviews": 1104,
+        "stock": 180,
+        "sku": "HA-BP-0024",
+        "description": "A 24-litre daypack with a ventilated mesh back for day walks and the commute. A padded sleeve takes a 15-inch laptop or a water bladder.",
+        "bullets": [
+          "Ventilated mesh back panel",
+          "Sleeve for a laptop or a 3 L bladder",
+          "Trekking pole loops",
+          "Chest strap with a whistle"
+        ],
+        "specs": {
+          "Volume": "24 L",
+          "Weight": "720 g",
+          "Back": "Tensioned mesh",
+          "Sleeve": "15-inch laptop or 3 L bladder",
+          "Fabric": "Recycled nylon 210D",
+          "Warranty": "10 years"
+        },
+        "variants": [
+          "Forest",
+          "Rust",
+          "Graphite"
+        ]
+      },
+      {
+        "id": "drybag",
+        "title": "Tett Dry Bag Set, 3 Sizes",
+        "brand": "Halden",
+        "category": "Backpacks",
+        "sub": "Dry bags",
+        "price": 119,
+        "rating": 4.8,
+        "reviews": 2260,
+        "stock": 520,
+        "sku": "HA-DB-0003",
+        "description": "Three roll-top dry bags in 5, 10 and 20 litres to organise a pack and keep a sleeping bag dry.",
+        "bullets": [
+          "5, 10 and 20 litres",
+          "Roll-top closure with a buckle",
+          "Taped seams",
+          "A different colour for each size"
+        ],
+        "specs": {
+          "In the set": "5 L, 10 L, 20 L",
+          "Weight": "150 g in total",
+          "Fabric": "Ripstop nylon 70D",
+          "Closure": "Roll-top",
+          "Waterproof": "Splash and rain, not immersion",
+          "Warranty": "2 years"
+        },
+        "variants": [
+          "Set of 3",
+          "Set of 5"
+        ]
+      },
+      {
+        "id": "jacket",
+        "title": "Storm Shell Jacket",
+        "brand": "Halden",
+        "category": "Clothing",
+        "sub": "Jackets",
+        "price": 899,
+        "rating": 4.6,
+        "reviews": 478,
+        "stock": 95,
+        "sku": "HA-JK-0100",
+        "description": "A three-layer waterproof shell with underarm zips for steep climbs. The hood fits over a climbing helmet and adjusts with one hand.",
+        "bullets": [
+          "Three-layer membrane, taped seams",
+          "Underarm ventilation zips",
+          "Helmet-compatible hood",
+          "Free of PFAS water repellents"
+        ],
+        "specs": {
+          "Waterproof": "20,000 mm",
+          "Breathability": "20,000 g/m²/24 h",
+          "Weight": "410 g (size M)",
+          "Fabric": "Recycled polyamide",
+          "Pockets": "2 chest, 1 inner",
+          "Warranty": "5 years"
+        },
+        "variants": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "old_price": 1099,
+        "badge": "Sale"
+      },
+      {
+        "id": "fleece",
+        "title": "Ull Merino Base Layer",
+        "brand": "Halden",
+        "category": "Clothing",
+        "sub": "Base layers",
+        "price": 279,
+        "rating": 4.7,
+        "reviews": 1320,
+        "stock": 260,
+        "sku": "HA-BL-0200",
+        "description": "A long-sleeve base layer in 200 g merino wool. It stays warm when damp and does not hold odour after days on the trail.",
+        "bullets": [
+          "100% merino wool, 200 g/m²",
+          "Flat seams that do not rub under a pack",
+          "Machine washable at 30 °C",
+          "Mulesing-free wool"
+        ],
+        "specs": {
+          "Material": "Merino wool",
+          "Weight": "200 g/m²",
+          "Fit": "Close",
+          "Care": "Machine wash 30 °C",
+          "Made in": "Poland",
+          "Warranty": "2 years"
+        },
+        "variants": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      },
+      {
+        "id": "socks",
+        "title": "Tur Hiking Socks, 2 Pairs",
+        "brand": "Halden",
+        "category": "Clothing",
+        "sub": "Socks",
+        "price": 79,
+        "rating": 4.9,
+        "reviews": 3410,
+        "stock": 880,
+        "sku": "HA-SK-0002",
+        "description": "Cushioned merino-blend socks with reinforced heels and toes. Two pairs, so one can dry while you wear the other.",
+        "bullets": [
+          "Merino wool blend",
+          "Cushioned sole, reinforced heel and toe",
+          "Stays up without a tight cuff",
+          "Two pairs in a pack"
+        ],
+        "specs": {
+          "Material": "62% merino, 36% polyamide, 2% elastane",
+          "Cushioning": "Medium",
+          "Height": "Crew",
+          "Care": "Machine wash 40 °C",
+          "Pairs": "2",
+          "Warranty": "2 years"
+        },
+        "variants": [
+          "36–39",
+          "40–43",
+          "44–47"
+        ]
+      },
+      {
+        "id": "stove",
+        "title": "Glo Gas Stove",
+        "brand": "Halden",
+        "category": "Camp kitchen",
+        "sub": "Stoves",
+        "price": 189,
+        "rating": 4.7,
+        "reviews": 1675,
+        "stock": 340,
+        "sku": "HA-ST-0001",
+        "description": "A folding canister stove that boils half a litre of water in about three minutes. It weighs 85 g and fits inside a mug.",
+        "bullets": [
+          "Boils 0.5 L in about 3 minutes",
+          "Weighs 85 g",
+          "Piezo igniter",
+          "Fits standard screw-thread canisters"
+        ],
+        "specs": {
+          "Power": "3,000 W",
+          "Weight": "85 g",
+          "Boil time": "About 3 min for 0.5 L",
+          "Fuel": "Screw-thread gas canister",
+          "Packed": "5 × 8 cm",
+          "Warranty": "3 years"
+        },
+        "variants": [
+          "Stove",
+          "Stove with windshield"
+        ]
+      },
+      {
+        "id": "pot",
+        "title": "Kok Cook Set, 2 Pots",
+        "brand": "Halden",
+        "category": "Camp kitchen",
+        "sub": "Cookware",
+        "price": 229,
+        "rating": 4.6,
+        "reviews": 742,
+        "stock": 150,
+        "sku": "HA-CK-0002",
+        "description": "Two hard-anodised aluminium pots with lids that double as frying pans. A canister and the stove nest inside.",
+        "bullets": [
+          "1.0 L and 1.6 L pots",
+          "Lids work as frying pans",
+          "Folding handles lock in place",
+          "Mesh bag included"
+        ],
+        "specs": {
+          "In the set": "2 pots, 2 lids",
+          "Material": "Hard-anodised aluminium",
+          "Weight": "420 g",
+          "Packed": "16 × 11 cm",
+          "Hobs": "Gas and spirit stoves",
+          "Warranty": "3 years"
+        },
+        "variants": [
+          "2 pots",
+          "3 pots"
+        ]
+      },
+      {
+        "id": "bottle",
+        "title": "Kilde Insulated Bottle 0.75 L",
+        "brand": "Halden",
+        "category": "Camp kitchen",
+        "sub": "Bottles and flasks",
+        "price": 129,
+        "rating": 4.8,
+        "reviews": 2890,
+        "stock": 610,
+        "sku": "HA-BT-0075",
+        "description": "A double-walled steel bottle that keeps tea hot for 12 hours and water cold for 24. The wide mouth takes ice cubes and is easy to clean.",
+        "bullets": [
+          "Hot for 12 hours, cold for 24",
+          "Leak-proof screw cap with a loop",
+          "Wide mouth",
+          "Fits most bike bottle cages"
+        ],
+        "specs": {
+          "Volume": "0.75 L",
+          "Weight": "340 g",
+          "Material": "Stainless steel 18/8",
+          "Hot / cold": "12 h / 24 h",
+          "Dishwasher": "Bottle yes, cap no",
+          "Warranty": "10 years"
+        },
+        "variants": [
+          "Forest",
+          "Rust",
+          "Steel"
+        ],
+        "badge": "New"
+      }
+    ],
+    "hero": {
+      "label": "Autumn range",
+      "title": [
+        "Pack lighter,",
+        "stay out longer"
+      ],
+      "text": "Tents, sleeping bags and packs chosen for three-season trips, with the weight and packed size on every product page.",
+      "cta": "See the range",
+      "image_alt": "Tent pitched beside a mountain lake"
+    },
+    "promos": [
+      {
+        "label": "This month",
+        "title": "Tent weeks",
+        "text": "Up to 15% off trekking tents and tarps while the autumn range arrives."
+      },
+      {
+        "label": "New",
+        "title": "New for autumn",
+        "text": "Insulated bottles and the Skur tarp have just arrived."
+      },
+      {
+        "label": "Last sizes",
+        "title": "End of line",
+        "text": "Last sizes and colours from the spring range, while stock lasts."
+      }
+    ],
+    "articles": [
+      {
+        "title": "How to choose a sleeping bag by temperature",
+        "excerpt": "Comfort, limit and extreme ratings mean different things. Here is which one to read, and how much margin to leave.",
+        "related": [
+          "bag0",
+          "mat",
+          "pillow"
+        ],
+        "body": [
+          "Every sleeping bag tested to the European standard carries three temperatures. Comfort is the one to buy by: it is the lowest temperature at which a cold sleeper stays warm through the night.",
+          "The limit rating assumes a warm sleeper curled up to save heat, and the extreme rating is a survival figure, not a camping one. Choose a comfort rating about five degrees below the coldest night you expect.",
+          "A bag only works with a mat under it. On frozen ground you lose more heat downwards than upwards, so pair a 0 °C bag with a mat rated R 4 or higher."
+        ]
+      },
+      {
+        "title": "What to pack for a three-day trek",
+        "excerpt": "A list that keeps a pack under ten kilos without leaving out anything you will miss.",
+        "related": [
+          "pack55",
+          "tent2",
+          "stove"
+        ],
+        "body": [
+          "Start with the three heaviest things: shelter, sleeping system and pack. Together they should weigh under five kilos for a three-season trip, which leaves room for food and water.",
+          "Clothing works in layers: a merino base, an insulating layer and a waterproof shell. Take two pairs of socks and one spare base layer, and nothing else spare.",
+          "Plan about 700 grams of food per person per day and a stove that boils half a litre quickly. Pack the sleeping bag in a dry bag at the bottom, and keep the shell and snacks at the top."
+        ]
+      },
+      {
+        "title": "Looking after a waterproof jacket",
+        "excerpt": "Wash it more often than you think. Dirt and body oils are what stop a membrane breathing.",
+        "related": [
+          "jacket",
+          "fleece",
+          "socks"
+        ],
+        "body": [
+          "A waterproof jacket stops working when the face fabric soaks up water, because moisture from inside can no longer escape. That usually means it needs washing, not replacing.",
+          "Wash at 30 °C with a detergent made for technical fabrics, close every zip first and rinse twice. Ordinary detergent leaves a residue that attracts water.",
+          "Tumble dry on low for twenty minutes to revive the water-repellent finish. When water stops beading even after a wash, reproof with a spray-on treatment."
+        ]
+      }
+    ],
+    "search": {
+      "placeholder": "Search tents, packs, sleeping bags…",
+      "recent": [
+        "two person tent",
+        "down sleeping bag",
+        "55 litre backpack",
+        "gas stove"
+      ],
+      "popular": [
+        "hiking socks",
+        "dry bags",
+        "insulated bottle",
+        "merino base layer"
+      ]
+    },
+    "about": {
+      "lead": "We make and sell outdoor equipment that is light enough to carry and strong enough to repair.",
+      "stock": "Tents, sleeping systems, packs, clothing and camp kitchen equipment. Every product page lists the weight, the packed size and where it is made."
+    },
+    "shipping": {
+      "free_from": 299,
+      "fee": 14.99,
+      "express_fee": 29.9,
+      "lead_days": 2
+    },
+    "price_filter": {
+      "steps": [
+        100,
+        300,
+        1000
+      ],
+      "max": 2500,
+      "step": 50
+    },
+    "trade_tiers": [
+      [
+        1,
+        4,
+        0
+      ],
+      [
+        5,
+        19,
+        6
+      ],
+      [
+        20,
+        49,
+        10
+      ],
+      [
+        50,
+        null,
+        15
+      ]
+    ],
+    "pickup": {
+      "stores": [
+        [
+          "Warszawa store",
+          "ul. Marszałkowska 84, 00-514 Warszawa",
+          "Mon–Sat 10:00–20:00"
+        ],
+        [
+          "Kraków store",
+          "ul. Długa 17, 31-147 Kraków",
+          "Mon–Sat 10:00–19:00"
+        ],
+        [
+          "Zakopane store",
+          "ul. Krupówki 30, 34-500 Zakopane",
+          "Mon–Sun 9:00–19:00"
+        ]
+      ],
+      "lockers": [
+        [
+          "Locker WAW-114",
+          "ul. Puławska 45, 02-508 Warszawa",
+          "Open 24/7"
+        ],
+        [
+          "Locker KRK-052",
+          "ul. Karmelicka 30, 31-128 Kraków",
+          "Open 24/7"
+        ]
+      ]
+    },
+    "assistant": {
+      "gift": {
+        "text": "Three presents for someone who spends weekends outdoors:",
+        "products": [
+          "bottle",
+          "socks",
+          "pillow"
+        ]
+      },
+      "project": {
+        "title": "Plan a first overnight trip",
+        "subtitle": "Shelter, sleeping bag and mat",
+        "prompt": "What do I need for a first overnight trip?",
+        "keywords": [
+          "overnight",
+          "first trip",
+          "camping trip"
+        ],
+        "text": "For a first overnight trip you need a shelter, a sleeping bag and a mat. These three together weigh about four kilos:",
+        "products": [
+          "tent2",
+          "bag0",
+          "mat"
+        ]
+      }
+    },
+    "sample_customer": {
+      "first": "Anna",
+      "last": "Kowalska",
+      "email": "anna@example.com",
+      "street": "ul. Marszałkowska 10",
+      "apartment": "m. 4",
+      "city": "Warszawa",
+      "postcode": "00-590",
+      "phone": "+48 600 555 019",
+      "support_phone": "+48 22 555 01 99",
+      "office": [
+        "al. Jerozolimskie 44, piętro 3",
+        "00-024 Warszawa"
+      ]
+    }
+  },
+  "provenance": {
+    "default": "sample",
+    "fields": {},
+    "open_questions": []
+  }
+}

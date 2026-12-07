@@ -1,0 +1,13 @@
+{
+  "_note": "Pages the mock template can produce and the components each one must render. verify.py counts every selector in the rendered page; a zero is a failed cell.",
+  "home": {"title": "Home", "components": {"Top bar (country, language, currency)": ".topnav-upper", "Header with logo, search, account actions": ".topnav-main", "Category navigation": ".topnav-cat", "Shopping assistant entry": ".ai-home-widget", "Hero banner": ".promo-banner-lg", "Product card": ".pcard", "Category card": ".cat-card", "Promo card": ".promo-card", "Article card": ".article-card", "Footer": ".footer"}},
+  "category": {"title": "Category listing", "components": {"Breadcrumb": ".breadcrumb", "Category tree": ".cat-tree-item", "Filter group": ".filter-group", "Price range": ".price-range", "Sort bar and view toggle": ".sort-bar", "Product card": ".pcard", "Pagination": ".pagination", "Footer": ".footer"}},
+  "product": {"title": "Product detail", "components": {"Breadcrumb": ".breadcrumb", "Gallery": ".gallery-main", "Gallery thumbnails": ".gallery-thumb", "Price block": ".cbx-pdp-price", "Volume pricing table": ".vol-table", "Quantity selector": ".qty", "Add to cart": ".cbx-pdp-cta", "Delivery estimate": ".cbx-delivery", "Bundle": ".sg-bundle", "Tabs": ".tab-bar", "Related products": ".pcard"}},
+  "cart": {"title": "Cart", "components": {"Cart line with quantity": ".qty", "Order summary": ".order-row", "Promo code": ".promo-row", "Alert": ".alert", "Checkout button": ".btn-full"}},
+  "checkout": {"title": "Checkout", "components": {"Step indicator": ".steps", "Form field": ".field", "Delivery options": ".ship-opt", "Order summary": ".order-row", "Minimal header": ".checkout-logo-container"}},
+  "confirmation": {"title": "Order confirmation", "components": {"Confirmation hero": ".cf-hero", "Order tracker": ".cf-track", "Order items and totals": ".cf-totals", "Recommendations": ".cf-recs"}},
+  "account": {"title": "Account", "components": {"Account navigation": ".account-nav-item", "Latest order": ".ac-latest", "Order list": ".ac-order", "Status badge": ".status-badge", "Stat tiles": ".ac-stat"}},
+  "login": {"title": "Sign in and register", "components": {"Form field": ".field", "Primary button": ".btn-filled-default", "Card": ".card-box"}},
+  "ai": {"title": "Shopping assistant", "components": {"Topic shortcuts": ".ai-topic", "Chat input": ".ai-input", "Starter prompts": ".aix-start"}},
+  "search": {"title": "Search", "via": "home", "components": {"Search field": ".search-wrap", "Search button": ".search-btn"}}
+}

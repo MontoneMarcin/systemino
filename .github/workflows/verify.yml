@@ -1,0 +1,36 @@
+name: Build and verify brands
+
+on:
+  push:
+    paths: ['brands/**', '.claude/skills/ecommerce-design-system/**']
+  pull_request:
+    paths: ['brands/**', '.claude/skills/ecommerce-design-system/**']
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+      - name: Build and verify every brand
+        run: |
+          status=0
+          for d in brands/*/; do
+            [ -f "$d/brand.json" ] || continue
+            echo "::group::$d"
+            python3 .claude/skills/ecommerce-design-system/scripts/run.py "$d" --shots || status=1
+            echo "::endgroup::"
+          done
+          exit $status
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: design-systems
+          path: brands/*/out/
